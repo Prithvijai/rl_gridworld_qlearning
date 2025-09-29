@@ -1,4 +1,3 @@
-# train.py
 import numpy as np
 from env import GridWorldEnv
 from agent import QLearningAgent

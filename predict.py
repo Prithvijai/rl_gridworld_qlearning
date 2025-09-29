@@ -1,4 +1,3 @@
-# predict.py
 import argparse, json, os, sys
 import numpy as np
 from collections import defaultdict
